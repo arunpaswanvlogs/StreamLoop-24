@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">GameLoop Live</string>
+    <string name="oauth_redirect_scheme">com.aistudio.gamelooplive.xqtrmk</string>
+</resources>

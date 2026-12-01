@@ -1,0 +1,6 @@
+{
+  "name": "GameLoop Live",
+  "description": "24/7 YouTube gaming video loop controller, local MP4 preview studio, and YouTube Live OAuth broadcaster.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
